@@ -1,7 +1,7 @@
 {
   "name": "Alisios",
   "short_name": "Alisios",
-  "description": "Juego de comercio y construcción sobre islas flotantes, para 2 a 4 personas. Funciona sin conexión.",
+  "description": "Juego de comercio y construcción sobre islas flotantes, para 2 a 6 personas. Funciona sin conexión.",
   "lang": "es",
   "start_url": "./",
   "scope": "./",

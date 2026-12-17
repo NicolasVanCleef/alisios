@@ -1,6 +1,6 @@
 # Alisios
 
-Juego de comercio y construcción sobre islas flotantes, para 2 a 4 personas (o contra bots). Funciona sin conexión.
+Juego de comercio y construcción sobre islas flotantes, para 2 a 6 personas (o contra bots). Funciona sin conexión.
 
 **Jugar:** https://nicolasvancleef.github.io/alisios/
 
